@@ -17,6 +17,7 @@ body:
       label: Minecraft Version
       description: What version of Minecraft were you running?
       options:
+        - 26.3
         - 26.2
         - 26.1 (LTS)
         - 1.21.11
