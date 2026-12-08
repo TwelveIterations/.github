@@ -41,6 +41,9 @@ labels:
   - name: 'Minecraft 26.3'
     color: '76ff03'
     description: Issues occurring in Minecraft 26.3
+  - name: 'Minecraft 26.4'
+    color: '76ff03'
+    description: Issues occurring in Minecraft 26.4
   - name: Bug
     color: 'ff0000'
     description: Something isn't working as expected
